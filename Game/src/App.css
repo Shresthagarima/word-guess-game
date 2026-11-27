@@ -1,0 +1,156 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #10131b;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  text-align: center;
+  min-height: 100vh;
+  padding: 25px 10px;
+}
+
+header {
+  border-bottom: 1px solid #444;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  letter-spacing: 4px;
+}
+
+header p {
+  color: #aaa;
+}
+
+.board {
+  display: grid;
+  gap: 7px;
+  justify-content: center;
+}
+
+.row {
+  display: flex;
+  gap: 7px;
+}
+
+.tile {
+  width: 58px;
+  height: 58px;
+  border: 2px solid #555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.tile.filled {
+  border-color: #999;
+}
+
+.tile.active {
+  border-color: white;
+}
+
+.correct {
+  background: #538d4e !important;
+  border-color: #538d4e !important;
+}
+
+.present {
+  background: #b59f3b !important;
+  border-color: #b59f3b !important;
+}
+
+.absent {
+  background: #3a3f4b !important;
+  border-color: #3a3f4b !important;
+}
+
+.keyboard {
+  margin: 30px auto 15px;
+  display: grid;
+  gap: 8px;
+  max-width: 500px;
+}
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+.key {
+  min-width: 30px;
+  height: 48px;
+  border: none;
+  border-radius: 5px;
+  background: #737b8b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 7px;
+}
+.key.wide {
+  min-width: 57px;
+  font-size: 10px;
+}
+.key:active {
+  transform: scale(0.95);
+}
+.restart {
+  margin-top: 20px;
+  padding: 10px 22px;
+  background: #538d4e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.modal-background {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.modal {
+  background: #202737;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.modal button {
+  padding: 12px 20px;
+  background: #538d4e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.solution {
+  color: #8ed889;
+  letter-spacing: 5px;
+}
+@media (max-width: 390px) {
+  .tile {
+    width: 50px;
+    height: 50px;
+  }
+  .key {
+    min-width: 25px;
+    height: 43px;
+    padding: 0 4px;
+  }
+  .key.wide {
+    min-width: 45px;
+  }
+}
